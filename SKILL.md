@@ -6,6 +6,11 @@ name: ks-author
 description: "快手作者数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手作者数据｜作者信息·作者主页·博主作品·按需取回"
+display_name_en: "Kuaishou Author"
+description_zh: "快手作者数据公开数据（只读、无需登录快手账号）：关键词搜索按 --keyword 返回视频标题、发布时间、点赞、评论、收藏与 user.id、user.user_id、user.name 等字段；博主作品命令按主页链接或纯数字 user_id 取回作品列表及可能的用户信息；视频评论返回 author_id、author_name、author_area 等评论者字段；支持按最多点赞或最新发布排序、时间与时长筛选，输出结构化 JSON，可导入 Excel/BI 做选题、竞品监控、KOL 筛选与舆情分析。按量 Token 单次最多 10000 条，包月搜索 30、作品 50、评论 60 为上限，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。"
+description_en: "Read-only Kuaishou creator public data (no login required): keyword search returns video titles, publish times, likes, comments, favorites and fields such as user.id, user.user_id, user.name; creator posts fetches post lists plus optional user info by profile URL or numeric user_id; video comments return commenter fields including author_id, author_name and author_area; supports most-liked or latest sorting plus time and duration filters, output as structured JSON importable to Excel/BI for topic research, competitor monitoring, KOL screening and sentiment analysis. Metered token up to 10,000 rows per call, monthly caps 30 searches / 50 posts / 60 comments (PLAN_LIMIT, exit code 1, do not retry with the same arguments)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
