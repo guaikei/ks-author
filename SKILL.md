@@ -9,7 +9,7 @@ description: "快手作者数据只读技能：关键词搜视频、博主作品
 description_zh: "快手作者数据公开数据（只读、无需登录快手账号）：关键词搜索按 --keyword 返回视频标题、发布时间、点赞、评论、收藏与 user.id、user.user_id、user.name 等字段；博主作品命令按主页链接或纯数字 user_id 取回作品列表及可能的用户信息；视频评论返回 author_id、author_name、author_area 等评论者字段；支持按最多点赞或最新发布排序、时间与时长筛选，输出结构化 JSON，可导入 Excel/BI 做选题、竞品监控、KOL 筛选与舆情分析。按量 Token 单次最多 10000 条，包月搜索 30、作品 50、评论 60 为上限，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。"
 description_en: "Read-only Kuaishou creator public data (no login required): keyword search returns video titles, publish times, likes, comments, favorites and fields such as user.id, user.user_id, user.name; creator posts fetches post lists plus optional user info by profile URL or numeric user_id; video comments return commenter fields including author_id, author_name and author_area; supports most-liked or latest sorting plus time and duration filters, output as structured JSON importable to Excel/BI for topic research, competitor monitoring, KOL screening and sentiment analysis. Metered token up to 10,000 rows per call, monthly caps 30 searches / 50 posts / 60 comments (PLAN_LIMIT, exit code 1, do not retry with the same arguments)."
 license: MIT
-version: 1.1.5
+version: 1.1.6
 author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
@@ -182,7 +182,7 @@ node "<SKILL_ROOT>/scripts/kuaishou/search-cli.js" --keyword "AI 教程" --sort 
   "message": "搜索任务完成",
   "timestamp": "2026/10/26 16:20:00",
   "request": { "command": "search", "keyword": "具身智能", "sort": 2, "time": 0, "duration": 0, "limit": 20 },
-  "metadata": { "skill_version": "1.1.5", "runtime_version": "22.22.2", "execution_time": 8421 },
+  "metadata": { "skill_version": "1.1.6", "runtime_version": "22.22.2", "execution_time": 8421 },
   "results": [{ "id": "3xabc", "caption": "..." }],
   "cost": 0.08
 }
